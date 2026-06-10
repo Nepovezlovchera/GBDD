@@ -1,0 +1,695 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{9B9A83CF-AC03-4C00-87E7-3D39BBE3C9BE}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>GBDD</RootNamespace>
+    <AssemblyName>GBDD</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AboutForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AboutForm.Designer.cs">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrandsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrandsForm.Designer.cs">
+      <DependentUpon>BrandsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrandsReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrandsReportForm.Designer.cs">
+      <DependentUpon>BrandsReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BrandsTableViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="BrandsTableViewForm.Designer.cs">
+      <DependentUpon>BrandsTableViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CaptainsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CaptainsForm.Designer.cs">
+      <DependentUpon>CaptainsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CaptainsReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CaptainsReportForm.Designer.cs">
+      <DependentUpon>CaptainsReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsForm.Designer.cs">
+      <DependentUpon>CarsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsListReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsListReportForm.Designer.cs">
+      <DependentUpon>CarsListReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsListViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsListViewForm.Designer.cs">
+      <DependentUpon>CarsListViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsOwnerAndreevForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsOwnerAndreevForm.Designer.cs">
+      <DependentUpon>CarsOwnerAndreevForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsOwnerAndreevReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsOwnerAndreevReportForm.Designer.cs">
+      <DependentUpon>CarsOwnerAndreevReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsOwnerShevtsovForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsOwnerShevtsovForm.Designer.cs">
+      <DependentUpon>CarsOwnerShevtsovForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsOwnerShevtsovReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsOwnerShevtsovReportForm.Designer.cs">
+      <DependentUpon>CarsOwnerShevtsovReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsReportForm.Designer.cs">
+      <DependentUpon>CarsReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsTableViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsTableViewForm.Designer.cs">
+      <DependentUpon>CarsTableViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsTONotPassedForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsTONotPassedForm.Designer.cs">
+      <DependentUpon>CarsTONotPassedForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsTONotPassedReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsTONotPassedReportForm.Designer.cs">
+      <DependentUpon>CarsTONotPassedReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsTOPpassedForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsTOPpassedForm.Designer.cs">
+      <DependentUpon>CarsTOPpassedForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="CarsTOPpassedReportForm .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CarsTOPpassedReportForm .Designer.cs">
+      <DependentUpon>CarsTOPpassedReportForm .cs</DependentUpon>
+    </Compile>
+    <Compile Include="DriversForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DriversForm.Designer.cs">
+      <DependentUpon>DriversForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DriversReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DriversReportForm.Designer.cs">
+      <DependentUpon>DriversReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DriversTableViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DriversTableViewForm.Designer.cs">
+      <DependentUpon>DriversTableViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EmployeesFilterLieutenantsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EmployeesFilterLieutenantsForm.Designer.cs">
+      <DependentUpon>EmployeesFilterLieutenantsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EmployeesFilterLieutenantsReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EmployeesFilterLieutenantsReportForm.Designer.cs">
+      <DependentUpon>EmployeesFilterLieutenantsReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EmployeesTableViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EmployeesTableViewForm.Designer.cs">
+      <DependentUpon>EmployeesTableViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EmployeesForm .cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EmployeesForm .Designer.cs">
+      <DependentUpon>EmployeesForm .cs</DependentUpon>
+    </Compile>
+    <Compile Include="EmployeesReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EmployeesReportForm.Designer.cs">
+      <DependentUpon>EmployeesReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FiltersForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FiltersForm.Designer.cs">
+      <DependentUpon>FiltersForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GIBDD_variant_22DataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GIBDD_variant_22DataSet.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="GIBDD_variant_22DataSet1.cs">
+      <DependentUpon>GIBDD_variant_22DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="GIBDD_variant_22DataSet1.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>GIBDD_variant_22DataSet1.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="HeadOfDepartmentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HeadOfDepartmentForm.Designer.cs">
+      <DependentUpon>HeadOfDepartmentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HeadOfDepartmentReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HeadOfDepartmentReportForm.Designer.cs">
+      <DependentUpon>HeadOfDepartmentReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HRChartForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HRChartForm.Designer.cs">
+      <DependentUpon>HRChartForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HRReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HRReportForm.Designer.cs">
+      <DependentUpon>HRReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="HRTableViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="HRTableViewForm.Designer.cs">
+      <DependentUpon>HRTableViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectorsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InspectorsForm.Designer.cs">
+      <DependentUpon>InspectorsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InspectorsReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InspectorsReportForm.Designer.cs">
+      <DependentUpon>InspectorsReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InvestigatorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InvestigatorForm.Designer.cs">
+      <DependentUpon>InvestigatorForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InvestigatorReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InvestigatorReportForm.Designer.cs">
+      <DependentUpon>InvestigatorReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LieutenantColonelsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LieutenantColonelsForm.Designer.cs">
+      <DependentUpon>LieutenantColonelsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LieutenantColonelsReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LieutenantColonelsReportForm.Designer.cs">
+      <DependentUpon>LieutenantColonelsReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Main form.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Main form.Designer.cs">
+      <DependentUpon>Main form.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MajorsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MajorsForm.Designer.cs">
+      <DependentUpon>MajorsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MajorsReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MajorsReportForm.Designer.cs">
+      <DependentUpon>MajorsReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PositionsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PositionsForm.Designer.cs">
+      <DependentUpon>PositionsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PositionsReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PositionsReportForm.Designer.cs">
+      <DependentUpon>PositionsReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PositionsTableViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PositionsTableViewForm.Designer.cs">
+      <DependentUpon>PositionsTableViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RanksForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RanksForm.Designer.cs">
+      <DependentUpon>RanksForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RanksReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RanksReportForm.Designer.cs">
+      <DependentUpon>RanksReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RanksTableViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RanksTableViewForm.Designer.cs">
+      <DependentUpon>RanksTableViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RegistrarsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RegistrarsForm.Designer.cs">
+      <DependentUpon>RegistrarsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="RegistrarsReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RegistrarsReportForm.Designer.cs">
+      <DependentUpon>RegistrarsReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SeniorInspectorForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SeniorInspectorForm.Designer.cs">
+      <DependentUpon>SeniorInspectorForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SeniorInspectorReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SeniorInspectorReportForm.Designer.cs">
+      <DependentUpon>SeniorInspectorReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SeniorLieutenant.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SeniorLieutenant.Designer.cs">
+      <DependentUpon>SeniorLieutenant.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SeniorLieutenantReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SeniorLieutenantReportForm.Designer.cs">
+      <DependentUpon>SeniorLieutenantReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SplashForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SplashForm.Designer.cs">
+      <DependentUpon>SplashForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StolenCarsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StolenCarsForm.Designer.cs">
+      <DependentUpon>StolenCarsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StolenCarsReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StolenCarsReportForm.Designer.cs">
+      <DependentUpon>StolenCarsReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StolenCarsTableViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StolenCarsTableViewForm.Designer.cs">
+      <DependentUpon>StolenCarsTableViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StolenFoundForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StolenFoundForm.Designer.cs">
+      <DependentUpon>StolenFoundForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StolenFoundReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StolenFoundReportForm.Designer.cs">
+      <DependentUpon>StolenFoundReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StolenListReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StolenListReportForm.Designer.cs">
+      <DependentUpon>StolenListReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StolenListViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StolenListViewForm.Designer.cs">
+      <DependentUpon>StolenListViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StolenNotFoundForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StolenNotFoundForm.Designer.cs">
+      <DependentUpon>StolenNotFoundForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StolenNotFoundReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StolenNotFoundReportForm.Designer.cs">
+      <DependentUpon>StolenNotFoundReportForm.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AboutForm.resx">
+      <DependentUpon>AboutForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrandsForm.resx">
+      <DependentUpon>BrandsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrandsReportForm.resx">
+      <DependentUpon>BrandsReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="BrandsTableViewForm.resx">
+      <DependentUpon>BrandsTableViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CaptainsForm.resx">
+      <DependentUpon>CaptainsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CaptainsReportForm.resx">
+      <DependentUpon>CaptainsReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsForm.resx">
+      <DependentUpon>CarsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsListReportForm.resx">
+      <DependentUpon>CarsListReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsListViewForm.resx">
+      <DependentUpon>CarsListViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsOwnerAndreevForm.resx">
+      <DependentUpon>CarsOwnerAndreevForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsOwnerAndreevReportForm.resx">
+      <DependentUpon>CarsOwnerAndreevReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsOwnerShevtsovForm.resx">
+      <DependentUpon>CarsOwnerShevtsovForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsOwnerShevtsovReportForm.resx">
+      <DependentUpon>CarsOwnerShevtsovReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsReportForm.resx">
+      <DependentUpon>CarsReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsTableViewForm.resx">
+      <DependentUpon>CarsTableViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsTONotPassedForm.resx">
+      <DependentUpon>CarsTONotPassedForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsTONotPassedReportForm.resx">
+      <DependentUpon>CarsTONotPassedReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsTOPpassedForm.resx">
+      <DependentUpon>CarsTOPpassedForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CarsTOPpassedReportForm .resx">
+      <DependentUpon>CarsTOPpassedReportForm .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DriversForm.resx">
+      <DependentUpon>DriversForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DriversReportForm.resx">
+      <DependentUpon>DriversReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DriversTableViewForm.resx">
+      <DependentUpon>DriversTableViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeesFilterLieutenantsForm.resx">
+      <DependentUpon>EmployeesFilterLieutenantsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeesFilterLieutenantsReportForm.resx">
+      <DependentUpon>EmployeesFilterLieutenantsReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeesTableViewForm.resx">
+      <DependentUpon>EmployeesTableViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeesForm .resx">
+      <DependentUpon>EmployeesForm .cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EmployeesReportForm.resx">
+      <DependentUpon>EmployeesReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FiltersForm.resx">
+      <DependentUpon>FiltersForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HeadOfDepartmentForm.resx">
+      <DependentUpon>HeadOfDepartmentForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HeadOfDepartmentReportForm.resx">
+      <DependentUpon>HeadOfDepartmentReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HRChartForm.resx">
+      <DependentUpon>HRChartForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HRReportForm.resx">
+      <DependentUpon>HRReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="HRTableViewForm.resx">
+      <DependentUpon>HRTableViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectorsForm.resx">
+      <DependentUpon>InspectorsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InspectorsReportForm.resx">
+      <DependentUpon>InspectorsReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InvestigatorForm.resx">
+      <DependentUpon>InvestigatorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InvestigatorReportForm.resx">
+      <DependentUpon>InvestigatorReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LieutenantColonelsForm.resx">
+      <DependentUpon>LieutenantColonelsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LieutenantColonelsReportForm.resx">
+      <DependentUpon>LieutenantColonelsReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Main form.resx">
+      <DependentUpon>Main form.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MajorsForm.resx">
+      <DependentUpon>MajorsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MajorsReportForm.resx">
+      <DependentUpon>MajorsReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PositionsForm.resx">
+      <DependentUpon>PositionsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PositionsReportForm.resx">
+      <DependentUpon>PositionsReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PositionsTableViewForm.resx">
+      <DependentUpon>PositionsTableViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="RanksForm.resx">
+      <DependentUpon>RanksForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RanksReportForm.resx">
+      <DependentUpon>RanksReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RanksTableViewForm.resx">
+      <DependentUpon>RanksTableViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RegistrarsForm.resx">
+      <DependentUpon>RegistrarsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="RegistrarsReportForm.resx">
+      <DependentUpon>RegistrarsReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SeniorInspectorForm.resx">
+      <DependentUpon>SeniorInspectorForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SeniorInspectorReportForm.resx">
+      <DependentUpon>SeniorInspectorReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SeniorLieutenant.resx">
+      <DependentUpon>SeniorLieutenant.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SeniorLieutenantReportForm.resx">
+      <DependentUpon>SeniorLieutenantReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SplashForm.resx">
+      <DependentUpon>SplashForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StolenCarsForm.resx">
+      <DependentUpon>StolenCarsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StolenCarsReportForm.resx">
+      <DependentUpon>StolenCarsReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StolenCarsTableViewForm.resx">
+      <DependentUpon>StolenCarsTableViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StolenFoundForm.resx">
+      <DependentUpon>StolenFoundForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StolenFoundReportForm.resx">
+      <DependentUpon>StolenFoundReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StolenListReportForm.resx">
+      <DependentUpon>StolenListReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StolenListViewForm.resx">
+      <DependentUpon>StolenListViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StolenNotFoundForm.resx">
+      <DependentUpon>StolenNotFoundForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StolenNotFoundReportForm.resx">
+      <DependentUpon>StolenNotFoundReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="GIBDD_variant_22DataSet.xsc">
+      <DependentUpon>GIBDD_variant_22DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="GIBDD_variant_22DataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>GIBDD_variant_22DataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="GIBDD_variant_22DataSet.xss">
+      <DependentUpon>GIBDD_variant_22DataSet.xsd</DependentUpon>
+    </None>
+    <None Include="GIBDD_variant_22DataSet1.xsc">
+      <DependentUpon>GIBDD_variant_22DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="GIBDD_variant_22DataSet1.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>GIBDD_variant_22DataSet1.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="GIBDD_variant_22DataSet1.xss">
+      <DependentUpon>GIBDD_variant_22DataSet1.xsd</DependentUpon>
+    </None>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="GIBDD_variant_22.accdb">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+    <None Include="Resources\68514ddb82682c33aade5b5d.jpg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
